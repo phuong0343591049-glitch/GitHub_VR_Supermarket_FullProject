@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP005
+  m_EditorClassIdentifier: 
+  productId: SP005
+  productName: "M\xEC \u0102n Li\u1EC1n T\xF4m Chua Cay"
+  category: 0
+  unitPrice: 5000
+  unitName: "G\xF3i"
+  description: "M\xEC \u0102n Li\u1EC1n T\xF4m Chua Cay - M\u1EB7t h\xE0ng khu v\u1EF1c
+    Th\u1EF1c ph\u1EA9m."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 3309721434599488089, guid: 3e80eb625bde4e34296048e040a3920d, type: 3}
+  visualShape: 3
+  primaryColor: {r: 0.95, g: 0.22, b: 0.28, a: 1}
+  accentColor: {r: 1, g: 0.82, b: 0.18, a: 1}
+  worldDimensions: {x: 0.13, y: 0.1, z: 0.05}
+  massKg: 0.12

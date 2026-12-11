@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP016
+  m_EditorClassIdentifier: 
+  productId: SP016
+  productName: "N\u01B0\u1EDBc Cam \xC9p Nguy\xEAn Ch\u1EA5t"
+  category: 1
+  unitPrice: 38000
+  unitName: "H\u1ED9p"
+  description: "N\u01B0\u1EDBc Cam \xC9p Nguy\xEAn Ch\u1EA5t - M\u1EB7t h\xE0ng khu
+    v\u1EF1c \u0110\u1ED3 u\u1ED1ng."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 2984426063501772709, guid: 724ca31e31ea06645af9b82a5448f6a0, type: 3}
+  visualShape: 0
+  primaryColor: {r: 1, g: 0.62, b: 0.12, a: 1}
+  accentColor: {r: 0.16, g: 0.68, b: 0.28, a: 1}
+  worldDimensions: {x: 0.09, y: 0.21, z: 0.07}
+  massKg: 1

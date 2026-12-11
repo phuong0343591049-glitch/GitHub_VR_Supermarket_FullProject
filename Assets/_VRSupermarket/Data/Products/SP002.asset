@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP002
+  m_EditorClassIdentifier: 
+  productId: SP002
+  productName: "N\u01B0\u1EDBc Su\u1ED1i Tinh Khi\u1EBFt"
+  category: 1
+  unitPrice: 6000
+  unitName: Chai
+  description: "N\u01B0\u1EDBc Su\u1ED1i Tinh Khi\u1EBFt - M\u1EB7t h\xE0ng khu v\u1EF1c
+    \u0110\u1ED3 u\u1ED1ng."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 6025209248910091930, guid: 38ed6101670cc754c8fcfb8ee540ee74, type: 3}
+  visualShape: 1
+  primaryColor: {r: 0.62, g: 0.88, b: 0.99, a: 1}
+  accentColor: {r: 0.08, g: 0.45, b: 0.88, a: 1}
+  worldDimensions: {x: 0.075, y: 0.22, z: 0.075}
+  massKg: 0.5

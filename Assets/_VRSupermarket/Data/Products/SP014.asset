@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP014
+  m_EditorClassIdentifier: 
+  productId: SP014
+  productName: "D\u1EA7u G\u1ED9i Th\u1EA3o D\u01B0\u1EE3c"
+  category: 3
+  unitPrice: 78000
+  unitName: Chai
+  description: "D\u1EA7u G\u1ED9i Th\u1EA3o D\u01B0\u1EE3c - M\u1EB7t h\xE0ng khu
+    v\u1EF1c \u0110\u1ED3 gia d\u1EE5ng."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 4698449710635623959, guid: c83ce623fa37c27448bdae89ff51d729, type: 3}
+  visualShape: 1
+  primaryColor: {r: 0.46, g: 0.24, b: 0.76, a: 1}
+  accentColor: {r: 0.92, g: 0.78, b: 0.98, a: 1}
+  worldDimensions: {x: 0.09, y: 0.23, z: 0.07}
+  massKg: 0.68

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP006
+  m_EditorClassIdentifier: 
+  productId: SP006
+  productName: "K\u1EB9o Tr\xE1i C\xE2y T\u1ED5ng H\u1EE3p"
+  category: 2
+  unitPrice: 18000
+  unitName: "G\xF3i"
+  description: "K\u1EB9o Tr\xE1i C\xE2y T\u1ED5ng H\u1EE3p - M\u1EB7t h\xE0ng khu
+    v\u1EF1c B\xE1nh k\u1EB9o."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 2538295067685268459, guid: 6b2cbf8daf4488b4cb3ebe457a61d486, type: 3}
+  visualShape: 3
+  primaryColor: {r: 0.94, g: 0.28, b: 0.64, a: 1}
+  accentColor: {r: 0.32, g: 0.88, b: 0.95, a: 1}
+  worldDimensions: {x: 0.12, y: 0.16, z: 0.06}
+  massKg: 0.2

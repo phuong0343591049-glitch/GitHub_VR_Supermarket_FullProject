@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fedadb41613044eb1fc34ddcf5e9ef, type: 3}
+  m_Name: SP007
+  m_EditorClassIdentifier: 
+  productId: SP007
+  productName: "G\u1EA1o Th\u01A1m ST25 T\xFAi 2Kg"
+  category: 0
+  unitPrice: 55000
+  unitName: "T\xFAi"
+  description: "G\u1EA1o Th\u01A1m ST25 T\xFAi 2Kg - M\u1EB7t h\xE0ng khu v\u1EF1c
+    Th\u1EF1c ph\u1EA9m."
+  productIcon: {fileID: 0}
+  productPrefab: {fileID: 4301182386973993246, guid: 9d61659ebf00e5c46ae8e0999e79638f, type: 3}
+  visualShape: 3
+  primaryColor: {r: 0.96, g: 0.92, b: 0.78, a: 1}
+  accentColor: {r: 0.18, g: 0.65, b: 0.32, a: 1}
+  worldDimensions: {x: 0.16, y: 0.23, z: 0.09}
+  massKg: 2
